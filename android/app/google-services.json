@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "313486986807",
+    "project_id": "uum-plus",
+    "storage_bucket": "uum-plus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313486986807:android:d9092bd84f1fffe17ff9b2",
+        "android_client_info": {
+          "package_name": "com.uumplus.uumplus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "313486986807-ktgdvovsks1pvgc75uk9t3pv8qoaha1e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.uumplus.uumplus",
+            "certificate_hash": "545841aa059e93353eb696e17584d1f89187c722"
+          }
+        },
+        {
+          "client_id": "313486986807-bmuifq64gmarriga8rgbu0f9o4kp0mp4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTEJkBL7OisyZjosQDBajjVjZNBL8ATH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "313486986807-bmuifq64gmarriga8rgbu0f9o4kp0mp4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "313486986807-pppe468advtt92ac9f7dur5a7la55ssu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.uumplus.uumplus"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
