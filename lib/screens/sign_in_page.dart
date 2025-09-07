@@ -145,7 +145,7 @@ class _LoginScreenState extends State<SignInPageScreen> {
 
                 ),
 
-                const SizedBox(width: 30.0),
+                const SizedBox(width: 1.0),
 
                 /*GestureDetector(
 
